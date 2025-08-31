@@ -1,0 +1,33 @@
+# Python cache / build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.env/
+.venv/
+venv/
+ENV/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDE-specific
+.vscode/
+.idea/
+
+# Project files
+.env             # real env file (ignored)
+!*.env.example   # keep example env files
+*.csv            # ignore all CSVs (input/output data)
+cookies.json     # session cookies
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
